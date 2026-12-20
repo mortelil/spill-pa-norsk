@@ -2,6 +2,8 @@
 
 Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du trenger din egen kopi av spillet. **Velg en spilltittel for installasjonsveiledning og riktig pakke.**
 
+[Bidra](BIDRA.md)
+
 ## Velg spill
 
 | Spill og veiledning | Spillutgave | Slik installeres norsk |
