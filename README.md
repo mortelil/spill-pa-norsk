@@ -35,9 +35,13 @@ Disse prosjektene vedlikeholdes av andre. Følg lenkene for informasjon og insta
 - [Stardew Valley – Stjerneduggdalen](https://github.com/Empyreum/Stjerneduggdalen) · [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/34211)
 - [Hollow Knight: Silksong – Norwegian Translation](https://www.nexusmods.com/hollowknightsilksong/mods/667)
 
-## Har du funnet en skrivefeil?
+## Vil du bidra?
 
-Åpne spillets side og velg **Meld en feil**. Skriv hvor i spillet du fant teksten, hva som står der og hva du foreslår i stedet.
+Jeg tar gjerne imot bidrag og vil gjerne ha flere med på laget! Du kan hjelpe med oversettelse, korrektur, spilltesting eller kode. Små rettelser er også velkomne, og du trenger ikke kunne programmere for å bidra. Åpne en sak eller send et endringsforslag (pull request) i repoet til spillet du vil hjelpe med.
+
+Har du funnet en skrivefeil? Åpne spillets side og velg **Meld en feil**. Skriv hvor i spillet du fant teksten, hva som står der og hva du foreslår i stedet.
+
+Jeg er også åpen for forslag til andre spill som burde få norsk tekst. **Vet du om andre norske oversettelser? Si fra!** [Send et forslag eller tips her](https://github.com/mortelil/spill-pa-norsk/issues/new), eller ta kontakt der hvis du vil bidra og er usikker på hvor du skal begynne.
 
 ## Om installatøren
 
