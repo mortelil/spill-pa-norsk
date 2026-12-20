@@ -1,28 +1,46 @@
 # 🇳🇴 Spill på norsk
 
-Her finner du gratis fanoversettelser til bokmål. Du trenger din egen kopi av spillet. Velg spilltittelen for å se hva du trenger og hvordan du installerer norsk.
+Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du trenger din egen kopi av spillet. **Velg en spilltittel for installasjonsveiledning og riktig pakke.**
+
+## Velg spill
+
+| Spill og veiledning | Spillutgave | Slik installeres norsk |
+|---|---|---|
+| [A Hat in Time](https://github.com/mortelil/a-hat-in-time-norsk) | Steam | Abonner via Steam Workshop og velg English. |
+| [A Short Hike](https://github.com/mortelil/a-short-hike-norsk) | Steam · bygg 20289045 | Kopier én språkfil til spillmappen og velg Norsk. |
+| [Lil Gator Game](https://github.com/mortelil/lil-gator-game-norsk) | Steam · bygg 22215268 · Windows x64 / Proton | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
+| [The Legend of Zelda: Breath of the Wild](https://github.com/mortelil/botw-norsk) | Switch **1.9.0** · Yuzu / Savage Wind<br>Wii U EU **1.5.0 (v208)** · Cemu | To ferdige pakker: pakk ut i spillets modmappe eller Cemus `graphicPacks`. Bruk **English (UK) / EUen**. |
+| [The Legend of Zelda: Tears of the Kingdom](https://github.com/mortelil/totk-norsk) | Switch **1.4.3** · TOTK Recomp / emulatorer med RomFS-modder | Pakk ut i modmappen, aktiver Norsk og velg **English (UK) / EUen**. |
+| [The Legend of Zelda: Ocarina of Time](https://github.com/mortelil/oot-norsk) | Longshot · testet med nightly v4.2.0 | Legg til modmappen i Longshot og velg Norsk bokmål. |
+| [Untitled Goose Game](https://github.com/mortelil/untitled-goose-game-norsk) | Steam · bygg 6172342 · Windows x64 / Proton | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
+| [Yooka-Laylee](https://github.com/mortelil/yooka-laylee-norsk) | Originalspillet fra 2017 · Steam-bygg 5047809 · Windows x64 / Proton / native Linux x64 | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
+
+### BOTW og TOTK: versjoner og installasjon
+
+**Breath of the Wild:** Switch-pakken er bygget for **1.9.0**, og Wii U/Cemu-pakken for europeisk **1.5.0 (v208)**. Begge inneholder ferdige modfiler; spilleren trenger ikke Python. På Yuzu/Savage Wind legges `Norsk` i spillets modmappe. I Cemu legges `Norsk` i `graphicPacks`, aktiveres under Mods og brukes med europeisk spillutgave og engelsk konsollspråk. Spillsiden beskriver også manuell kopiering for eksisterende Atmosphere- og SDCafiine-oppsett på fysisk konsoll. Pakkene er teknisk kontrollert, men ikke bekreftet spilltestet.
+
+**Tears of the Kingdom:** Pakken er bygget for **1.4.3** og kan brukes med **TOTK Recomp og emulatorer som støtter RomFS-modder**. Pakk ut `Norsk` i modmappen og aktiver den. Ingen Python eller Zstandard-installasjon er nødvendig. **Testet med TOTK Recomp**; emulatorer og fysisk Switch er ikke bekreftet spilltestet.
+
+Begge bruker **English (UK) / britisk engelsk (EUen)**. Fjern den gamle USen-modden ved oppgradering fra v0.1.0. Spilloppdateringer og DLC følger ikke med.
+
+## Se norsk tekst i spillene
+
+Klikk på et bilde for å åpne spillsiden med bildet i større størrelse og full veiledning.
 
 <p align="center">
-<a href="https://github.com/mortelil/a-hat-in-time-norsk"><img src="https://raw.githubusercontent.com/mortelil/a-hat-in-time-norsk/main/skjermbilde.png" alt="A Hat in Time – Filvalg og menyer på norsk" width="32%"></a> <a href="https://github.com/mortelil/totk-norsk"><img src="https://raw.githubusercontent.com/mortelil/totk-norsk/main/skjermbilde.png" alt="The Legend of Zelda: Tears of the Kingdom – Zelda snakker med Link under slottet" width="32%"></a> <a href="https://github.com/mortelil/lil-gator-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/lil-gator-game-norsk/main/skjermbilde.png" alt="Lil Gator Game – Startmeny med norske innstillinger" width="32%"></a><br>
-<a href="https://github.com/mortelil/botw-norsk"><img src="https://raw.githubusercontent.com/mortelil/botw-norsk/main/skjermbilde.png" alt="The Legend of Zelda: Breath of the Wild – «Våkn opp, Link.»" width="32%"></a> <a href="https://github.com/mortelil/untitled-goose-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/untitled-goose-game-norsk/main/skjermbilde.png" alt="Untitled Goose Game – Valg mellom én og to spillere" width="32%"></a> <a href="https://github.com/mortelil/oot-norsk"><img src="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png" alt="The Legend of Zelda: Ocarina of Time – Nytt spill på tittelskjermen" width="32%"></a>
+<a href="https://github.com/mortelil/oot-norsk"><img src="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png" alt="Ocarina of Time – Kong Zora takker Link på norsk" width="49%"></a>
+<a href="https://github.com/mortelil/totk-norsk"><img src="https://raw.githubusercontent.com/mortelil/totk-norsk/main/skjermbilde.png" alt="Tears of the Kingdom – Wortsworth snakker om notatene i Kakariko på norsk" width="49%"></a><br>
+<a href="https://github.com/mortelil/lil-gator-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/lil-gator-game-norsk/main/skjermbilde.png" alt="Lil Gator Game – norsk dialog med Andromeda om rommonstre" width="49%"></a>
+<a href="https://github.com/mortelil/yooka-laylee-norsk"><img src="https://raw.githubusercontent.com/mortelil/yooka-laylee-norsk/main/skjermbilde.png" alt="Yooka-Laylee – norsk dialog med Rextro om toppscore" width="49%"></a><br>
+<a href="https://github.com/mortelil/a-short-hike-norsk"><img src="https://raw.githubusercontent.com/mortelil/a-short-hike-norsk/main/skjermbilde.png" alt="A Short Hike – norsk samtale ved campingvognene" width="49%"></a>
+<a href="https://github.com/mortelil/untitled-goose-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/untitled-goose-game-norsk/main/skjermbilde.png" alt="Untitled Goose Game – norsk opplæring i å bøye seg fram" width="49%"></a><br>
+<a href="https://github.com/mortelil/a-hat-in-time-norsk"><img src="https://raw.githubusercontent.com/mortelil/a-hat-in-time-norsk/main/skjermbilde.png" alt="A Hat in Time – filvalg og menyer på norsk" width="49%"></a>
+<a href="https://github.com/mortelil/botw-norsk"><img src="https://raw.githubusercontent.com/mortelil/botw-norsk/main/skjermbilde.png" alt="Breath of the Wild – «Våkn opp, Link.»" width="49%"></a>
 </p>
-
-## Oversettelser fra mortelil
-
-| Spill og veiledning | Spillutgave | Nedlasting |
-|---|---|---|
-| [A Hat in Time](https://github.com/mortelil/a-hat-in-time-norsk) | Steam · bygg 27202116 | [Last ned ZIP](https://github.com/mortelil/a-hat-in-time-norsk/releases/download/v0.2.0/a-hat-in-time-norsk-v0.2.0.zip) |
-| [A Short Hike](https://github.com/mortelil/a-short-hike-norsk) | Steam · bygg 20289045 | [Last ned ZIP](https://github.com/mortelil/a-short-hike-norsk/releases/download/v0.1.0/a-short-hike-norsk-v0.1.0.zip) |
-| [Lil Gator Game](https://github.com/mortelil/lil-gator-game-norsk) | Steam · Windows x64 eller Proton | [Last ned ZIP](https://github.com/mortelil/lil-gator-game-norsk/releases/download/v0.2.0/lil-gator-game-norsk-v0.2.0.zip) |
-| [The Legend of Zelda: Breath of the Wild](https://github.com/mortelil/botw-norsk) | Savage Wind · Switch 1.9.0 | [Last ned ZIP](https://github.com/mortelil/botw-norsk/releases/download/v0.1.0/BOTW-Norsk-v0.1.0.zip) |
-| [The Legend of Zelda: Tears of the Kingdom](https://github.com/mortelil/totk-norsk) | TOTK Recomp · Switch 1.4.3 | [Last ned ZIP](https://github.com/mortelil/totk-norsk/releases/download/v0.1.0/TOTK-Norsk-v0.1.0.zip) |
-| [The Legend of Zelda: Ocarina of Time](https://github.com/mortelil/oot-norsk) | Longshot | [Last ned ZIP](https://github.com/mortelil/oot-norsk/releases/download/v0.5.2/OOT-Norsk-Longshot-v0.5.2.zip) |
-| [Untitled Goose Game](https://github.com/mortelil/untitled-goose-game-norsk) | Steam · Windows x64 eller Proton | [Last ned ZIP](https://github.com/mortelil/untitled-goose-game-norsk/releases/download/v0.2.1/untitled-goose-game-norsk-v0.2.1.zip) |
-| [Yooka-Laylee](https://github.com/mortelil/yooka-laylee-norsk) | Steam · originalspillet fra 2017 | [Last ned ZIP](https://github.com/mortelil/yooka-laylee-norsk/releases/download/v0.2.0/yooka-laylee-norsk-v0.2.0.zip) |
 
 ## Flere norske fanoversettelser
 
-Disse prosjektene vedlikeholdes av andre. På Nexus Mods finner du nedlasting og installasjonsveiledning for hvert spill.
+Disse prosjektene vedlikeholdes av andre. Følg lenkene for informasjon og installasjonsveiledning.
 
 - [Stardew Valley – Stjerneduggdalen](https://www.nexusmods.com/stardewvalley/mods/34211)
 - [Hollow Knight: Silksong – Norwegian Translation](https://www.nexusmods.com/hollowknightsilksong/mods/667)
