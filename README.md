@@ -2,8 +2,6 @@
 
 Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du trenger din egen kopi av spillet. **Velg en spilltittel for installasjonsveiledning og riktig pakke.**
 
-[Bidra](BIDRA.md)
-
 ## Velg spill
 
 | Spill og veiledning | Spillutgave | Slik installeres norsk |
@@ -39,11 +37,9 @@ Disse prosjektene vedlikeholdes av andre. Følg lenkene for informasjon og insta
 
 ## Vil du bidra?
 
-Jeg tar gjerne imot bidrag og vil gjerne ha flere med på laget! Du kan hjelpe med oversettelse, korrektur, spilltesting eller kode. Små rettelser er også velkomne, og du trenger ikke kunne programmere for å bidra. Åpne en sak eller send et endringsforslag (pull request) i repoet til spillet du vil hjelpe med.
+Hjelp gjerne med oversettelse, korrektur, testing eller kode – små bidrag er også velkomne. Du trenger ikke kunne programmere. [Les hvordan du kan bidra](BIDRA.md).
 
-Har du funnet en skrivefeil? Åpne spillets side og velg **Meld en feil**. Skriv hvor i spillet du fant teksten, hva som står der og hva du foreslår i stedet.
-
-Jeg er også åpen for forslag til andre spill som burde få norsk tekst. **Vet du om andre norske oversettelser? Si fra!** [Send et forslag eller tips her](https://github.com/mortelil/spill-pa-norsk/issues/new), eller ta kontakt der hvis du vil bidra og er usikker på hvor du skal begynne.
+Fant du en feil? Velg **Meld en feil** på spillets side. Har du forslag til spill eller tips om andre norske oversettelser? [Send oss et tips](https://github.com/mortelil/spill-pa-norsk/issues/new).
 
 ## Om installatøren
 
