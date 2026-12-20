@@ -18,14 +18,14 @@ Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du 
 ## Skjermbilder
 
 <p align="center">
-<a href="https://github.com/mortelil/oot-norsk"><img src="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png" alt="Ocarina of Time – Kong Zora takker Link på norsk" width="49%"></a>
-<a href="https://github.com/mortelil/totk-norsk"><img src="https://raw.githubusercontent.com/mortelil/totk-norsk/main/skjermbilde.png" alt="Tears of the Kingdom – Wortsworth snakker om notatene i Kakariko på norsk" width="49%"></a><br>
-<a href="https://github.com/mortelil/lil-gator-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/lil-gator-game-norsk/main/skjermbilde.png" alt="Lil Gator Game – norsk dialog med Andromeda om rommonstre" width="49%"></a>
-<a href="https://github.com/mortelil/yooka-laylee-norsk"><img src="https://raw.githubusercontent.com/mortelil/yooka-laylee-norsk/main/skjermbilde.png" alt="Yooka-Laylee – norsk dialog med Rextro om toppscore" width="49%"></a><br>
-<a href="https://github.com/mortelil/a-short-hike-norsk"><img src="https://raw.githubusercontent.com/mortelil/a-short-hike-norsk/main/skjermbilde.png" alt="A Short Hike – norsk samtale ved campingvognene" width="49%"></a>
-<a href="https://github.com/mortelil/untitled-goose-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/untitled-goose-game-norsk/main/skjermbilde.png" alt="Untitled Goose Game – norsk opplæring i å bøye seg fram" width="49%"></a><br>
-<a href="https://github.com/mortelil/a-hat-in-time-norsk"><img src="https://raw.githubusercontent.com/mortelil/a-hat-in-time-norsk/main/skjermbilde.png" alt="A Hat in Time – filvalg og menyer på norsk" width="49%"></a>
-<a href="https://github.com/mortelil/botw-norsk"><img src="https://raw.githubusercontent.com/mortelil/botw-norsk/main/skjermbilde.png" alt="Breath of the Wild – «Våkn opp, Link.»" width="49%"></a>
+<a href="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png" alt="Ocarina of Time – Kong Zora takker Link på norsk" width="49%"></a>
+<a href="https://raw.githubusercontent.com/mortelil/totk-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/totk-norsk/main/skjermbilde.png" alt="Tears of the Kingdom – Wortsworth snakker om notatene i Kakariko på norsk" width="49%"></a><br>
+<a href="https://raw.githubusercontent.com/mortelil/lil-gator-game-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/lil-gator-game-norsk/main/skjermbilde.png" alt="Lil Gator Game – norsk dialog med Andromeda om rommonstre" width="49%"></a>
+<a href="https://raw.githubusercontent.com/mortelil/yooka-laylee-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/yooka-laylee-norsk/main/skjermbilde.png" alt="Yooka-Laylee – norsk dialog med Rextro om toppscore" width="49%"></a><br>
+<a href="https://raw.githubusercontent.com/mortelil/a-short-hike-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/a-short-hike-norsk/main/skjermbilde.png" alt="A Short Hike – norsk samtale ved campingvognene" width="49%"></a>
+<a href="https://raw.githubusercontent.com/mortelil/untitled-goose-game-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/untitled-goose-game-norsk/main/skjermbilde.png" alt="Untitled Goose Game – norsk opplæring i å bøye seg fram" width="49%"></a><br>
+<a href="https://raw.githubusercontent.com/mortelil/a-hat-in-time-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/a-hat-in-time-norsk/main/skjermbilde.png" alt="A Hat in Time – filvalg og menyer på norsk" width="49%"></a>
+<a href="https://raw.githubusercontent.com/mortelil/botw-norsk/main/skjermbilde.png"><img src="https://raw.githubusercontent.com/mortelil/botw-norsk/main/skjermbilde.png" alt="Breath of the Wild – «Våkn opp, Link.»" width="49%"></a>
 </p>
 
 ## Flere norske fanoversettelser
