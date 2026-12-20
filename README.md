@@ -15,17 +15,7 @@ Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du 
 | [Untitled Goose Game](https://github.com/mortelil/untitled-goose-game-norsk) | Steam · bygg 6172342 · Windows x64 / Proton | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
 | [Yooka-Laylee](https://github.com/mortelil/yooka-laylee-norsk) | Originalspillet fra 2017 · Steam-bygg 5047809 · Windows x64 / Proton / native Linux x64 | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
 
-### BOTW og TOTK: versjoner og installasjon
-
-**Breath of the Wild:** Switch-pakken er bygget for **1.9.0**, og Wii U/Cemu-pakken for europeisk **1.5.0 (v208)**. Begge inneholder ferdige modfiler; spilleren trenger ikke Python. På Yuzu/Savage Wind legges `Norsk` i spillets modmappe. I Cemu legges `Norsk` i `graphicPacks`, aktiveres under Mods og brukes med europeisk spillutgave og engelsk konsollspråk. Spillsiden beskriver også manuell kopiering for eksisterende Atmosphere- og SDCafiine-oppsett på fysisk konsoll. Pakkene er teknisk kontrollert, men ikke bekreftet spilltestet.
-
-**Tears of the Kingdom:** Pakken er bygget for **1.4.3** og kan brukes med **TOTK Recomp og emulatorer som støtter RomFS-modder**. Pakk ut `Norsk` i modmappen og aktiver den. Ingen Python eller Zstandard-installasjon er nødvendig. **Testet med TOTK Recomp**; emulatorer og fysisk Switch er ikke bekreftet spilltestet.
-
-Begge bruker **English (UK) / britisk engelsk (EUen)**. Fjern den gamle USen-modden ved oppgradering fra v0.1.0. Spilloppdateringer og DLC følger ikke med.
-
-## Se norsk tekst i spillene
-
-Klikk på et bilde for å åpne spillsiden med bildet i større størrelse og full veiledning.
+## Skjermbilder
 
 <p align="center">
 <a href="https://github.com/mortelil/oot-norsk"><img src="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png" alt="Ocarina of Time – Kong Zora takker Link på norsk" width="49%"></a>
