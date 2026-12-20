@@ -2,6 +2,11 @@
 
 Her finner du gratis fanoversettelser til bokmål. Du trenger din egen kopi av spillet. Velg spilltittelen for å se hva du trenger og hvordan du installerer norsk.
 
+<p align="center">
+<a href="https://github.com/mortelil/a-hat-in-time-norsk"><img src="https://raw.githubusercontent.com/mortelil/a-hat-in-time-norsk/main/skjermbilde.png" alt="A Hat in Time – Filvalg og menyer på norsk" width="32%"></a> <a href="https://github.com/mortelil/totk-norsk"><img src="https://raw.githubusercontent.com/mortelil/totk-norsk/main/skjermbilde.png" alt="The Legend of Zelda: Tears of the Kingdom – Zelda snakker med Link under slottet" width="32%"></a> <a href="https://github.com/mortelil/lil-gator-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/lil-gator-game-norsk/main/skjermbilde.png" alt="Lil Gator Game – Startmeny med norske innstillinger" width="32%"></a><br>
+<a href="https://github.com/mortelil/botw-norsk"><img src="https://raw.githubusercontent.com/mortelil/botw-norsk/main/skjermbilde.png" alt="The Legend of Zelda: Breath of the Wild – «Våkn opp, Link.»" width="32%"></a> <a href="https://github.com/mortelil/untitled-goose-game-norsk"><img src="https://raw.githubusercontent.com/mortelil/untitled-goose-game-norsk/main/skjermbilde.png" alt="Untitled Goose Game – Valg mellom én og to spillere" width="32%"></a> <a href="https://github.com/mortelil/oot-norsk"><img src="https://raw.githubusercontent.com/mortelil/oot-norsk/main/skjermbilde.png" alt="The Legend of Zelda: Ocarina of Time – Nytt spill på tittelskjermen" width="32%"></a>
+</p>
+
 ## Oversettelser fra mortelil
 
 | Spill og veiledning | Spillutgave | Nedlasting |
