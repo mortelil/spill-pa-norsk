@@ -1,6 +1,8 @@
 # 🇳🇴 Spill på norsk
 
-Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du trenger din egen kopi av spillet. **Velg en spilltittel for installasjonsveiledning og riktig pakke.**
+Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. **Oversettelsene i våre egne prosjekter er skrevet av AI.** Korrektur og tilbakemeldinger fra spillere er velkomne.
+
+Du trenger din egen kopi av spillet. **Velg en spilltittel for installasjonsveiledning og riktig pakke.**
 
 ## Velg spill
 
@@ -32,7 +34,7 @@ Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du 
 
 ## Flere norske fanoversettelser
 
-Disse prosjektene vedlikeholdes av andre. Følg lenkene for informasjon og installasjonsveiledning.
+Disse prosjektene vedlikeholdes av andre og har egne arbeidsmåter. Omtalen av AI ovenfor gjelder våre egne prosjekter. Følg lenkene for informasjon og installasjonsveiledning.
 
 - [Stardew Valley – Stjerneduggdalen](https://github.com/Empyreum/Stjerneduggdalen) · [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/34211)
 - [Hollow Knight: Silksong – Norwegian Translation](https://www.nexusmods.com/hollowknightsilksong/mods/667)
