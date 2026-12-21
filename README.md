@@ -8,6 +8,7 @@ Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du 
 |---|---|---|
 | [A Hat in Time](https://github.com/mortelil/a-hat-in-time-norsk) | Steam | Abonner via Steam Workshop og velg English. |
 | [A Short Hike](https://github.com/mortelil/a-short-hike-norsk) | Steam · bygg 20289045 | Kopier én språkfil til spillmappen og velg Norsk. |
+| [Hollow Knight](https://github.com/mortelil/hollowknight-norsk) | Steam · 1.5.12620 · Windows x64 / Proton | Grafisk installatør henter nødvendige modbiblioteker. Velg Norsk bokmål i spillet. |
 | [Lil Gator Game](https://github.com/mortelil/lil-gator-game-norsk) | Steam · bygg 22215268 · Windows x64 / Proton | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
 | [The Legend of Zelda: Breath of the Wild](https://github.com/mortelil/botw-norsk) | Switch **1.9.0** · Yuzu / Savage Wind<br>Wii U EU **1.5.0 (v208)** · Cemu | To ferdige pakker: pakk ut i spillets modmappe eller Cemus `graphicPacks`. Bruk **English (UK) / EUen**. |
 | [The Legend of Zelda: Tears of the Kingdom](https://github.com/mortelil/totk-norsk) | Switch **1.4.3** · TOTK Recomp / emulatorer med RomFS-modder | Pakk ut i modmappen, aktiver Norsk og velg **English (UK) / EUen**. |
