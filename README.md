@@ -12,6 +12,7 @@ Gratis fanoversettelser til bokmål – med norsk dialog, menyer og oppdrag. Du 
 | [The Legend of Zelda: Breath of the Wild](https://github.com/mortelil/botw-norsk) | Switch **1.9.0** · Yuzu / Savage Wind<br>Wii U EU **1.5.0 (v208)** · Cemu | To ferdige pakker: pakk ut i spillets modmappe eller Cemus `graphicPacks`. Bruk **English (UK) / EUen**. |
 | [The Legend of Zelda: Tears of the Kingdom](https://github.com/mortelil/totk-norsk) | Switch **1.4.3** · TOTK Recomp / emulatorer med RomFS-modder | Pakk ut i modmappen, aktiver Norsk og velg **English (UK) / EUen**. |
 | [The Legend of Zelda: Ocarina of Time](https://github.com/mortelil/oot-norsk) | Longshot · testet med nightly v4.2.0 | Legg til modmappen i Longshot og velg Norsk bokmål. |
+| [Tinykin](https://github.com/mortelil/tinykin-norsk) | Steam · bygg 10185644 · Windows x64 / Proton | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
 | [Untitled Goose Game](https://github.com/mortelil/untitled-goose-game-norsk) | Steam · bygg 6172342 · Windows x64 / Proton | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
 | [Yooka-Laylee](https://github.com/mortelil/yooka-laylee-norsk) | Originalspillet fra 2017 · Steam-bygg 5047809 · Windows x64 / Proton / native Linux x64 | Grafisk installatør med alt som trengs. Velg Norsk bokmål i spillet. |
 
